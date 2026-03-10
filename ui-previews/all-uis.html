@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SDLC Factory — All UI Previews</title>
+  <style>
+    :root{--bg:#f5f7fa;--panel:#fff;--line:#e4e7ec;--txt:#101828;--muted:#667085;--brand:#10a37f;--nav:#1f232b}
+    *{box-sizing:border-box;font-family:Inter,Arial,sans-serif}body{margin:0;background:var(--bg);color:var(--txt)}
+    .shell{display:flex;min-height:100vh}.side{width:280px;background:var(--nav);color:#fff;padding:18px;position:sticky;top:0;height:100vh}
+    .logo{font-size:26px;font-weight:700;margin-bottom:20px}.n{padding:10px 12px;border-radius:10px;margin:6px 0;font-size:20px}.n.a{background:#343b47;color:#79efd0}
+    .main{flex:1}.top{height:68px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 20px;font-size:34px}
+    .av{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--brand);color:#fff}
+    .wrap{padding:20px}.sec{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:16px}
+    h2{margin:0 0 6px;font-size:34px}p{margin:6px 0;color:var(--muted);font-size:18px}.row{display:flex;gap:10px;flex-wrap:wrap}
+    .chip{padding:6px 10px;border-radius:999px;font-size:13px;background:#e7f8f1;color:#067a59}.chip.r{background:#fee4e2;color:#b42318}.chip.b{background:#e7efff;color:#1849a9}
+    .btn{background:var(--brand);color:#fff;border:none;border-radius:10px;padding:8px 12px;font-size:14px}.box{border:1px solid var(--line);border-radius:12px;padding:10px;background:#fff}
+    .g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+    .dot{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;color:#fff;background:var(--brand);font-weight:700}.dot.r{background:#ef4444}
+    .process{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}.step{text-align:center;width:96px}
+  </style>
+</head>
+<body>
+<div class="shell">
+  <aside class="side">
+    <div class="logo">OpenAI SDLC Development</div>
+    <div class="n">Projects</div><div class="n a">Process</div><div class="n">AI Governance</div><div class="n">Bulk Upload</div><div class="n">Tasks Pending</div><div class="n">Workflow Builder</div><div class="n">Agents</div><div class="n">Multi-Agent Builder</div><div class="n">KPI Dashboard</div><div class="n">Finance</div><div class="n">Integrations</div><div class="n">Communications</div><div class="n">OpenAI Integration</div><div class="n">Settings</div>
+  </aside>
+  <main class="main">
+    <div class="top">SDLC Factory <div class="av">U</div></div>
+    <div class="wrap">
+      <section class="sec" id="projects"><h2>Projects UI</h2><p>Search + status + cards + phase labels (matching screenshot style)</p><div class="g3"><div class="box"><b>Supplier Forecast-to-Commit Agent</b><p>Procurement spends significant time chasing suppliers due to stockouts and manual communication.</p><span class="chip">Complete</span><span class="chip r">High</span><span class="chip b">Phase: Run</span></div><div class="box"><b>OpenAI User Onboarding</b><p>Customers and internal users lack a measurable onboarding and enablement path.</p><span class="chip r">High</span><span class="chip b">Not Started</span></div><div class="box"><b>Procure to Pay AI Agent</b><p>The process is manual and prone to delays and inefficiencies in processing.</p><span class="chip r">Error</span><span class="chip">Active</span><span class="chip b">Phase: Completed</span></div></div></section>
+
+      <section class="sec" id="new-project"><h2>New Project UI</h2><p>AI auto-fill + governance + intake form</p><div class="g2"><div class="box"><b>AI Auto-Fill</b><p>Prompt textarea + voice + generate fields</p><button class="btn">Generate Fields</button></div><div class="box"><b>Governance Profiles</b><p>Default Enterprise • Tier 1-4</p><span class="chip">Selected</span></div></div></section>
+
+      <section class="sec" id="chat"><h2>Chat Room UI</h2><p>Left channel rail + message stream + composer</p><div class="g2"><div class="box"><b>#intake</b><p>#requirements #architecture #dev #qa #release</p><span class="chip">SDLC Process</span></div><div class="box"><b>System</b><p>**New Project Created:** Procure to Pay AI Agent</p><p>**Business Owner:** Finance Department • **Data Sensitivity:** Internal • **Priority:** High</p><button class="btn">Send</button></div></div></section>
+
+      <section class="sec" id="process"><h2>Process UI</h2><p>7-phase pipeline + Test & Validate panel with tabs/actions</p><div class="process"><div class="step"><div class="dot">1</div>Governance</div><div class="step"><div class="dot">2</div>Design</div><div class="step"><div class="dot">3</div>Build</div><div class="step"><div class="dot">4</div>Deploy</div><div class="step"><div class="dot" style="background:#f59e0b">5</div>Test</div><div class="step"><div class="dot">6</div>Run</div><div class="step"><div class="dot" style="background:#e5e7eb;color:#111">7</div>Complete</div></div><div class="box" style="margin-top:10px"><b>Test & Validate</b><p>E2E Walkthrough • Deploy Health • AI Technical Review • Business Validation</p><span class="chip">passed</span><button class="btn" style="margin-left:8px">Run E2E Test</button></div></section>
+
+      <section class="sec" id="governance"><h2>Governance UI</h2><p>Profile editor with tabs: Guardrails, Branding, ROI, Workflow tiers</p><div class="row"><span class="chip">Data classification required</span><span class="chip">Security review required</span><span class="chip b">Tier 3 Transformation</span></div></section>
+
+      <section class="sec" id="workflow"><h2>Workflow Builder UI</h2><p>Process template editor with ordered steps, sub-steps, and flow preview</p><div class="g2"><div class="box"><b>Default Process Template</b><p>1 Governance • 2 Design • 3 Build • 4 Deploy • 5 Test • 6 Run • 7 Complete</p><span class="chip">Automated/Human loop types</span></div><div class="box"><b>Process Flow Preview</b><p>Governance → Design → Build → Deploy → Test → Run → Complete</p><span class="chip b">Selected step: Design</span></div></div></section>
+
+      <section class="sec" id="agents"><h2>Agents UI</h2><p>Agent library + builder + test/deploy panels</p><div class="g2"><div class="box">Agent Library (Solution Architect, Requirements Analyst)</div><div class="box">Agent Builder (name, role, prompt, model, temp)</div></div></section>
+
+      <section class="sec" id="multi-agent"><h2>Multi-Agent Builder UI</h2><p>Three-panel builder: node palette, canvas, and node properties</p><div class="g2"><div class="box"><b>Node Palette</b><p>Agent • Orchestrator • Router • Input • Output • Tool</p><span class="chip">Pattern: Swarm</span></div><div class="box"><b>Canvas</b><p>User Request → Swarm Controller → Final Response</p><span class="chip b">2 connections</span><span class="chip">Save / Run</span></div></div></section>
+
+      <section class="sec" id="kpi"><h2>KPI Dashboard UI</h2><p>Executive metrics, monthly insights, and chart panels</p><div class="g4"><div class="box">Total Projects 20</div><div class="box">Avg Cycle 5.2d</div><div class="box">Codex Tasks 113</div><div class="box">PRs 53</div></div><div class="g4" style="margin-top:10px"><div class="box">Monthly Actions 34</div><div class="box">Monthly Tokens 146k</div><div class="box">Avg Process 74.9h</div><div class="box">E2E Pass Rate 95%</div></div><div class="g2" style="margin-top:10px"><div class="box">Activity Trend (Projects vs Codex Tasks)</div><div class="box">Codex Task Status (Completed/Failed/Pending)</div></div></section>
+
+      <section class="sec" id="finance"><h2>Finance UI</h2><p>Monthly usage, action log, billing, email templates tabs</p><div class="g4"><div class="box">Actions 34</div><div class="box">Cost $43.80</div><div class="box">Tokens 146k</div><div class="box">Avg $1.29</div></div></section>
+
+      <section class="sec" id="integrations"><h2>Integrations UI</h2><p>Webhook cards + test/edit/delete + payload template editor</p><div class="box">Webhook: POST / trigger_event=manual / status=success</div></section>
+
+      <section class="sec" id="communications"><h2>Communications UI</h2><p>Twilio channels + test send + conversation history realtime</p><div class="box">SMS Channel • +1 555-0100 • bound agent: Support Bot</div></section>
+
+      <section class="sec" id="openai"><h2>OpenAI Integration UI</h2><p>MCP URL, setup instructions, tools catalog</p><div class="box">https://{project}.supabase.co/functions/v1/mcp-server</div></section>
+
+      <section class="sec" id="settings"><h2>Settings UI</h2><p>AI provider config + model + API key + automation toggles</p><div class="row"><span class="chip">Provider: OpenAI Codex</span><span class="chip">Status: Connected</span><button class="btn">Run Test</button></div></section>
+
+      <section class="sec" id="tasks"><h2>Tasks Pending UI</h2><p>Pending summary cards + failed steps + architect questions</p><div class="row"><span class="chip r">Build Failed</span><span class="chip b">Action Required</span></div></section>
+
+      <section class="sec" id="bulk"><h2>Bulk Upload UI</h2><p>CSV/JSON/Excel upload + inline use-case entry + history</p><div class="row"><button class="btn">File Upload</button><button class="btn">Add Inline</button></div></section>
+    </div>
+  </main>
+</div>
+</body>
+</html>
