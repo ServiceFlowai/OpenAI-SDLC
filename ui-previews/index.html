@@ -1,0 +1,83 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SDLC Factory UI Previews</title>
+  <style>
+    :root{--bg:#f4f5f7;--card:#fff;--text:#101828;--muted:#667085;--line:#e4e7ec;--brand:#10a37f;--nav:#1f232b}
+    *{box-sizing:border-box;font-family:Inter,Arial,sans-serif} body{margin:0;background:var(--bg);color:var(--text)}
+    .shell{display:flex;min-height:100vh}.sidebar{width:280px;background:var(--nav);color:#fff;padding:20px;position:sticky;top:0;height:100vh}
+    .logo{font-size:36px;font-weight:700;line-height:1.15;margin-bottom:26px}.navl{font-size:12px;color:#98a2b3;letter-spacing:.08em}
+    .item{margin-top:8px;padding:10px 12px;border-radius:10px;font-size:24px}.item.active{background:#343b47;color:#7df0d2}
+    .main{flex:1}.top{height:74px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 22px;font-size:38px}
+    .avatar{width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center}
+    .page{padding:26px}.h1{font-size:52px;margin:0 0 6px}.sub{font-size:24px;color:var(--muted)}
+    .row{display:flex;gap:12px;align-items:center;margin-top:16px}.input,.sel,.btn{border-radius:12px;padding:12px 14px;font-size:22px;border:1px solid var(--line);background:#fff}
+    .input{flex:1}.btn{background:var(--brand);color:#fff;border:none}
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}.title{font-size:30px;font-weight:600}
+    .mut{font-size:20px;color:var(--muted)}.badge{display:inline-block;padding:6px 12px;border-radius:999px;font-size:16px;margin-right:8px}
+    .ok{background:#e7f8f1;color:#067a59}.err{background:#fee4e2;color:#b42318}.prog{background:#e6efff;color:#1849a9}
+    .section{margin-top:18px}.proc{display:flex;justify-content:space-between;gap:8px;margin-top:12px}.step{text-align:center;min-width:100px}
+    .dot{width:52px;height:52px;border-radius:50%;margin:auto;display:grid;place-items:center;color:#fff;font-weight:700}.g{background:var(--brand)}.r{background:#ef4444}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:12px}.small{font-size:18px}
+    @media(max-width:1200px){.grid3,.grid4,.split{grid-template-columns:1fr}.sidebar{width:220px}.logo{font-size:24px}.item{font-size:18px}.h1{font-size:34px}.sub,.mut,.input,.sel,.btn,.title{font-size:18px}}
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="logo">OpenAI SDLC Development</div>
+      <div class="navl">NAVIGATION</div>
+      <div class="item">Projects</div>
+      <div class="item active">Process</div>
+      <div class="item">AI Governance</div>
+      <div class="item">Workflow Builder</div>
+      <div class="item">Agents</div>
+      <div class="item">KPI Dashboard</div>
+      <div class="item">Finance</div>
+      <div class="item">Settings</div>
+    </aside>
+    <main class="main">
+      <div class="top"><span>SDLC Factory</span><span class="avatar">U</span></div>
+      <div class="page" id="projects">
+        <h1 class="h1">Projects Preview</h1><div class="sub">Card grid, search, status and sprint summary</div>
+        <div class="row"><div class="input">Search projects...</div><div class="sel">All</div><button class="btn">+ New Project</button></div>
+        <div class="grid3">
+          <div class="card"><div class="title">Supplier Forecast</div><p class="mut">Procurement automation scope</p><span class="badge ok">Complete</span><span class="badge err">High</span></div>
+          <div class="card"><div class="title">Demand Planning</div><p class="mut">S&OP AI-driven planning and alerts</p><span class="badge err">Error</span><span class="badge err">High</span></div>
+          <div class="card"><div class="title">Citizen Feedback Hub</div><p class="mut">Self-service requests + voting</p><span class="badge prog">In Progress</span><span class="badge err">High</span></div>
+        </div>
+      </div>
+
+      <div class="page section" id="process">
+        <h1 class="h1">Process Preview</h1><div class="sub">7-phase sprint pipeline with status indicators</div>
+        <div class="card"><div class="proc">
+          <div class="step"><div class="dot g">✓</div><div>Governance</div></div>
+          <div class="step"><div class="dot g">✓</div><div>Design</div></div>
+          <div class="step"><div class="dot r">×</div><div>Build</div></div>
+          <div class="step"><div class="dot g">✓</div><div>Deploy</div></div>
+          <div class="step"><div class="dot g">✓</div><div>Test</div></div>
+          <div class="step"><div class="dot g">✓</div><div>Run</div></div>
+          <div class="step"><div class="dot g">7</div><div>Complete</div></div>
+        </div><hr style="border:none;border-top:1px solid var(--line);margin:16px 0"><div class="title">Build · Codex AI</div><p class="mut">6 builds · 4 completed · 2 failed</p><button class="btn">Advance to Deploy</button></div>
+      </div>
+
+      <div class="page section" id="dashboard">
+        <h1 class="h1">KPI + Finance Preview</h1><div class="sub">Executive cards and billing summary blocks</div>
+        <div class="grid4">
+          <div class="card"><div class="small mut">Total Projects</div><div class="title">20</div></div>
+          <div class="card"><div class="small mut">Avg Cycle Time</div><div class="title">5.2d</div></div>
+          <div class="card"><div class="small mut">Codex Tasks</div><div class="title">113</div></div>
+          <div class="card"><div class="small mut">PRs Generated</div><div class="title">53</div></div>
+        </div>
+        <div class="split section">
+          <div class="card"><div class="title">Monthly Usage</div><p class="mut">Actions 34 · Cost $43.80 · Tokens 146k</p></div>
+          <div class="card"><div class="title">Settings Snapshot</div><p class="mut">Provider: OpenAI Codex · Status: Connected</p></div>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
